@@ -18,6 +18,8 @@ from url_utils import sanitize_error, validate_url
 
 try:
     from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
+import utils.transport
+import utils.session
 except ImportError:
     print("Error: playwright required. Install with: pip install -r requirements.txt && playwright install chromium")
     sys.exit(1)
